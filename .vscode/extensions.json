@@ -1,0 +1,47 @@
+{
+  "recommendations": [
+    "antfu.iconify",
+    "antfu.where-am-i",
+    "file-icons.file-icons",
+    // life savers!
+    "dbaeumer.vscode-eslint",
+    "usernamehw.errorlens",
+    "streetsidesoftware.code-spell-checker",
+    "eamodio.gitlens", 
+    "johnsoncodehk.vscode-tsconfig-helper",
+    "naumovs.color-highlight",
+    "znck.grammarly",
+    "bradlc.vscode-tailwindcss",
+    "vincaslt.highlight-matching-tag",
+    "esbenp.prettier-vscode",
+    "htmlhint.vscode-htmlhint",
+    "redhat.vscode-yaml",
+    "adpyke.vscode-sql-formatter",
+    "christian-kohler.path-intellisense",
+    "tamasfe.even-better-toml",
+    "yoavbls.pretty-ts-errors",
+    "hashicorp.terraform",
+    "biomejs.biome",
+    "golang.go",
+    "qufiwefefwoyn.inline-sql-syntax",
+    "typescriptteam.native-preview",
+    "pkief.material-icon-theme",
+    "davidanson.vscode-markdownlint",
+    "catppuccin.catppuccin-vsc",
+
+    "oven.bun-vscode",
+    "stylelint.vscode-stylelint",
+    "vue.volar",
+    
+    "ms-vscode-remote.remote-containers",
+    "ms-azuretools.vscode-containers",
+    "github.vscode-github-actions",
+    "ms-kubernetes-tools.vscode-kubernetes-tools",
+    "prisma.prisma",
+    "mechatroner.rainbow-csv",
+    "rangav.vscode-thunder-client",
+    "redhat.vscode-xml",
+    "github.copilot",
+    "oxc.oxc-vscode"
+  ]
+}
